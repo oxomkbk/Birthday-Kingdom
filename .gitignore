@@ -1,0 +1,7 @@
+node_modules
+.checks
+verification
+.claude
+.DS_Store
+Thumbs.db
+screenshot/*.png

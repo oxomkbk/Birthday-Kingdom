@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0a1f">
+  <title>生日王国 · Birthday Kingdom</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎂</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;600;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div id="loader">
+    <div class="l-inner">
+      <div class="l-crest">🎂</div>
+      <h1>生日王国</h1>
+      <p class="en">A Birthday Kingdom</p>
+      <div class="bar"><i></i></div>
+      <p class="lbl">正在为你准备一个世界…</p>
+    </div>
+  </div>
+  <div id="welcome" class="hidden">
+    <div class="w-card">
+      <div class="w-crest" aria-hidden="true">
+        <svg viewBox="0 0 64 46" width="52" height="38" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7">
+          <path d="M9 15l5 21q18-4 36 0l5-21-14 10-9-16-9 16zM14 41q18-4 36 0"/>
+          <path fill="currentColor" stroke="none" d="M32 19l2 5 4 2-4 2-2 5-2-5-4-2 4-2z"/>
+          <circle cx="32" cy="5" r="2"/><circle cx="7" cy="11" r="2"/><circle cx="57" cy="11" r="2"/>
+        </svg>
+      </div>
+      <small class="w-title"></small>
+      <h1><span id="welcomeName"></span><em>生日快乐</em></h1>
+      <p class="w-sub"></p>
+      <input id="nameInput" maxlength="20" autocomplete="off" aria-label="寿星的名字">
+      <button id="enterBtn" class="btn gold big">进入生日王国 <span aria-hidden="true">✦</span></button>
+      <button id="quickBtn" class="btn ghost">跳过开场，直接探索</button>
+      <p class="w-tip">点击进入后播放音乐，建议佩戴耳机<br>照片与心愿只保存在本机</p>
+    </div>
+  </div>
+  <div id="ui"></div>
+  <div id="fps"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
